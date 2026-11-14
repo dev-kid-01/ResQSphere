@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#101C35" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="alertGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#E63946" />
+    </linearGradient>
+  </defs>
+  <!-- Outer Shield -->
+  <path d="M50 7 L86 21 V48 C86 71 71 88 50 94 C29 88 14 71 14 48 V21 Z" fill="url(#shieldGrad)" stroke="#2563EB" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Inner Dynamic Radar/Sphere Arc -->
+  <circle cx="50" cy="50" r="27" stroke="url(#glowGrad)" stroke-width="2" stroke-dasharray="6 3" opacity="0.85"/>
+  <circle cx="50" cy="50" r="21" fill="#101C35" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Rescue Cross -->
+  <path d="M45.5 35 H54.5 V44 H63.5 V53 H54.5 V62 H45.5 V53 H36.5 V44 H45.5 Z" fill="url(#alertGrad)" rx="2"/>
+  <!-- Vital Center Dot -->
+  <circle cx="50" cy="48.5" r="3.5" fill="#FFFFFF"/>
+</svg>

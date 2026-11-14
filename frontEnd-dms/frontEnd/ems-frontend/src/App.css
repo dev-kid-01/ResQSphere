@@ -1,0 +1,35 @@
+/* ResQSphere Global Styles & Utility Animations */
+
+.spin-animation {
+  animation: resqSpin 1s linear infinite;
+}
+
+@keyframes resqSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Smooth Table Row Transitions */
+table tr {
+  transition: background-color 0.15s ease-in-out;
+}
+
+/* Form focus ring */
+input:focus, select:focus, textarea:focus {
+  border-color: #2563EB !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+}
+
+/* Card hover enhancements */
+.resq-card-hover {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.resq-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -6px rgba(16, 28, 53, 0.12);
+}
